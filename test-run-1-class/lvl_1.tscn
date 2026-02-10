@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cvpv1o1167qml"]
+
+[ext_resource type="Texture2D" uid="uid://bmts02ewk1f5k" path="res://Pictures/icon.svg" id="1_8t7b0"]
+[ext_resource type="Texture2D" uid="uid://cvlanx0uhm5fh" path="res://Pictures/How-to-draw-a-cartoon-tree-20.webp" id="2_jschv"]
+
+[node name="Lvl1" type="Node2D" unique_id=1712391901]
+
+[node name="Robot" type="Sprite2D" parent="." unique_id=425730652]
+modulate = Color(0.84705883, 0.40784314, 1, 1)
+position = Vector2(690.6644, 414)
+scale = Vector2(0.67968756, 0.6760528)
+texture = ExtResource("1_8t7b0")
+
+[node name="ChildRobot" type="Sprite2D" parent="Robot" unique_id=1731377978]
+position = Vector2(96.344086, 66.064514)
+scale = Vector2(0.37634408, 0.37634408)
+texture = ExtResource("1_8t7b0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1389168954]
+
+[node name="HowToDrawACartoonTree20" type="Sprite2D" parent="." unique_id=346210433]
+modulate = Color(1, 0.5254902, 0.21568628, 1)
+position = Vector2(546.6644, 326)
+scale = Vector2(0.45328736, 0.45333326)
+texture = ExtResource("2_jschv")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=638716079]
+offset_left = 82.0
+offset_top = 129.0
+offset_right = 339.0
+offset_bottom = 386.0
+color = Color(0.9999997, 0.8720775, 0.49792784, 1)
